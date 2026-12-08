@@ -1,6 +1,11 @@
 # Compiled class file
 *.class
 
+# Dependencies and build output
+node_modules/
+dist/
+npm-debug.log*
+
 # Log file
 *.log
 
